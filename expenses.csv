@@ -1,0 +1,17 @@
+Date,Category,Description,Amount,Payment_Mode
+2026-01-01,Food,Restaurant,500,UPI
+2026-01-02,Travel,Bus Ticket,200,Cash
+2026-01-03,Shopping,Clothes,1500,Card
+2026-01-04,Education,Books,800,UPI
+2026-01-05,Bills,Electricity,1200,UPI
+2026-01-06,Food,Lunch,300,Cash
+2026-01-07,Travel,Train,600,UPI
+2026-01-08,Shopping,Shoes,2000,Card
+2026-01-09,Food,Dinner,,UPI
+2026-01-10,,Mobile Recharge,399,UPI
+2026-01-11,Education,Course,2500,Card
+2026-01-12,Bills,Internet,700,UPI
+2026-01-13,Food,Restaurant,500,UPI
+2026-01-14,Travel,Taxi,350,Cash
+2026-01-15,Shopping,Accessories,,
+2026-01-01,Food,Restaurant,500,UPI
