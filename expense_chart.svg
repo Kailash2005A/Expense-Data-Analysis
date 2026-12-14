@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="white"/>
+<text x="450" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Category-wise Expense Analysis</text>
+<text x="25" y="260" transform="rotate(-90 25 260)" text-anchor="middle" font-family="Arial" font-size="16">Total Expense (Rs.)</text>
+<line x1="100" y1="440" x2="850" y2="440" stroke="black"/><line x1="100" y1="75" x2="100" y2="440" stroke="black"/>
+<g font-family="Arial" font-size="13" fill="black">
+<text x="88" y="444" text-anchor="end">0</text><text x="88" y="353" text-anchor="end">1,000</text><text x="88" y="262" text-anchor="end">2,000</text><text x="88" y="171" text-anchor="end">3,000</text><text x="88" y="80" text-anchor="end">4,000</text>
+<text x="175" y="465" text-anchor="middle">Shopping</text><text x="315" y="465" text-anchor="middle">Education</text><text x="455" y="465" text-anchor="middle">Food</text><text x="595" y="465" text-anchor="middle">Bills</text><text x="735" y="465" text-anchor="middle">Travel</text>
+</g>
+<g fill="#4472C4"><rect x="135" y="66" width="80" height="374"/><rect x="275" y="139" width="80" height="301"/><rect x="415" y="230" width="80" height="210"/><rect x="555" y="267" width="80" height="173"/><rect x="695" y="335" width="80" height="105"/></g>
+<g font-family="Arial" font-size="14" text-anchor="middle" fill="black"><text x="175" y="58">4,100</text><text x="315" y="131">3,300</text><text x="455" y="222">2,299</text><text x="595" y="259">1,900</text><text x="735" y="327">1,150</text></g>
+<text x="475" y="505" text-anchor="middle" font-family="Arial" font-size="16">Expense Category</text></svg>
