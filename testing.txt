@@ -1,0 +1,15 @@
+EXPENSE DATA CLEANING - TESTING EVIDENCE
+
+Automated tests are provided in test_project.py.
+Run them using: python -m unittest -v test_project.py
+
+Test cases:
+1. Normal records with missing values and duplicate removal.
+2. Zero expense amount is accepted.
+3. Non-numeric amount is converted to missing and imputed.
+4. Invalid date record is removed.
+5. Empty dataset raises a clear ValueError.
+6. Missing required column raises a clear ValueError.
+
+Run the test command and record the actual result before submission.
+Do not mark tests as passed until you execute them.
