@@ -1,22 +1,34 @@
 # Expense Data Cleaning & Exploratory Analysis
 
 ## Project Description
-This project performs expense data cleaning and exploratory data analysis using Python.
+This project performs data cleaning and exploratory data analysis on a fictional expense dataset using Python, Pandas, NumPy and Matplotlib.
 
-## Technologies Used
+## Dataset
+The original dataset contains 16 records, including missing values and an intentional duplicate row.
+
+## Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 
-## Main Activities
-1. Created fictional expense dataset.
-2. Identified missing values.
-3. Removed duplicate records.
-4. Cleaned the dataset.
-5. Calculated category-wise expenses.
-6. Generated a bar chart.
-7. Performed automated testing.
+## Data Cleaning
+1. Identify missing values.
+2. Convert expense amounts to numeric values.
+3. Fill missing category, description and payment mode values using the mode.
+4. Fill missing amounts using the median.
+5. Remove invalid dates and duplicate rows.
 
-## Project Status
-Week 1 Task 01 - Data Preprocessing
+## Analysis
+- Total expenses: Rs. 12,849.00
+- Average expense: Rs. 856.60
+- Category-wise expense totals
+- Labelled bar chart
+
+## Run
+Install dependencies with `pip install -r requirements.txt`.
+Run `python main.py`.
+Run tests with `python -m unittest -v test_project.py`.
+
+## Limitations
+The dataset is fictional. Median and mode imputation can affect the distribution of the data. Running main.py generates the Matplotlib PNG chart.
