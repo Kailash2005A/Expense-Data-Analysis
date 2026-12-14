@@ -1,15 +1,18 @@
 EXPENSE DATA CLEANING - TESTING EVIDENCE
 
-Automated tests are provided in test_project.py.
-Run them using: python -m unittest -v test_project.py
+Automated test command:
+python -m unittest -v test_project.py
 
-Test cases:
-1. Normal records with missing values and duplicate removal.
-2. Zero expense amount is accepted.
-3. Non-numeric amount is converted to missing and imputed.
-4. Invalid date record is removed.
-5. Empty dataset raises a clear ValueError.
-6. Missing required column raises a clear ValueError.
+Actual result from local execution:
+Ran 6 tests
+OK
 
-Run the test command and record the actual result before submission.
-Do not mark tests as passed until you execute them.
+Test coverage:
+1. Normal data and duplicate removal - passed.
+2. Zero amount accepted - passed.
+3. Non-numeric amount handled - passed.
+4. Invalid date removed - passed.
+5. Empty dataset rejected with clear ValueError - passed.
+6. Missing required column rejected with clear ValueError - passed.
+
+The main.py program was also executed successfully and generated clean.csv, category_totals.csv and expense_chart.png.
