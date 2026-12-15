@@ -53,3 +53,37 @@ guided_practice.py
 2.5 Population SD: 3.0
 2.5 Mean after adding 10: 16.0 variance: 9.0
 2.6 Pearson correlation: 0.0
+
+
+SHEET 3 WALKTHROUGH – OUTPUT FOR GUIDED PRACTICES 2.1–2.8
+
+2.1 Weighted score: 10.5
+2.1 Changed third feature: 6.5
+2.2 AB: [[ 8 11]
+ [ 6 15]]
+2.2 BA: [[ 4 11]
+ [ 2 19]]
+2.3 P(mobile and failed): 0.1
+2.3 P(failed given mobile): 0.4
+2.3 After 12 more mobile successes: 0.25
+2.4 Mean for measured requests (ms): 120.0
+2.4 Mean after adding peak-hour 300 ms: 150.0
+2.5 Mean: 6.0
+2.5 Population variance: 9.0
+2.5 Sample variance: 12.0
+2.5 Population SD: 3.0
+2.5 Mean after adding 10: 16.0
+2.5 Population variance after adding 10: 9.0
+2.6 Pearson correlation for y=x^2: 0.0
+2.6 Pearson correlation for y=3x: 1.0
+2.7 Finite difference h=0.01: 12.0601
+2.7 Finite difference h=0.1: 12.61
+2.7 Exact derivative at w=2: 12.0
+2.8 rate=0.25 step=1: w=4, loss=16
+2.8 rate=0.25 step=2: w=2, loss=4
+2.8 rate=0.25 step=3: w=1, loss=1
+2.8 rate=1.0 step=1: w=-8, loss=64
+2.8 rate=1.0 step=2: w=8, loss=64
+2.8 rate=1.0 step=3: w=-8, loss=64
+
+The earlier lesson.py, statistics_workshop.py, and learn_one_weight.py outputs remain documented in the same file before this guided-practice output section.
