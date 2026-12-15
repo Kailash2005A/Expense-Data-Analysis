@@ -5,16 +5,16 @@
 - Mean, median, population/sample variance and standard deviation.
 - Dot product, population/sample covariance and Pearson correlation.
 - Outlier experiment: replace the last study-hour value (5.0) with 25.0.
-- Constant-vector boundary case: eight values of 5.0; zero variance and standard deviation, with correlation reported as undefined.
+- Constant-vector boundary case: eight values of 5.0; zero spread, with correlation reported as undefined.
 - Gradient descent using learning rates 0.01 and 0.1; compare MSE loss over 100 updates.
 - Loss-versus-iteration plot, generated CSV outputs and automated tests.
-- A separate `walkthrough/` folder demonstrates the sample inputs printed in the Week 2 task instructions.
+- Separate `walkthrough/` folder now contains the visible Sheet 3 code examples and guided-practice exercises transcribed from the screenshots supplied.
 
 ## Data provenance
 The eight paired observations are the sample values explicitly printed in the Week 2 task screenshot. They are illustrative, self-created synthetic sample data, not collected personal records.
 
-## Sheet 3 walkthrough note
-The assignment says to reproduce the walkthrough using the sample data/code in Sheet 3 (Hands-On Code Walkthrough). That Sheet 3 material was not supplied in the screenshots or files available during preparation. The separate `walkthrough/` folder therefore reproduces the visible Week 2 sample inputs and required calculations; it must not be represented as an exact reproduction of unseen Sheet 3 code. If the Sheet 3 material is supplied, this folder can be aligned to it.
+## Sheet 3 walkthrough
+The separate `walkthrough/` folder reproduces the code and guided-practice sections visible in the supplied Sheet 3 screenshots. It includes the NumPy lesson, statistics workshop, one-weight gradient descent example and guided practices 2.1–2.6. Only visible captured sections are transcribed.
 
 ## Requirements
 - Python 3.9+
@@ -31,7 +31,7 @@ python study_time_stats.py
 python -m unittest discover -s tests -v
 ```
 
-The analysis script writes generated CSV files and `outputs/loss_curve.png`. The repository also includes an SVG copy of the loss plot.
+The analysis script writes generated CSV files and `outputs/loss_curve.png`.
 
 ## Results (population variance uses ddof=0)
 Study hours `[1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]`:
