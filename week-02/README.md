@@ -6,14 +6,15 @@
 - Dot product, population/sample covariance and Pearson correlation.
 - Outlier experiment: replace the last study-hour value (5.0) with 25.0.
 - Constant-vector boundary case: eight values of 5.0; zero variance and standard deviation, with correlation reported as undefined.
-- Gradient descent using learning rates 0.01 and 0.1; compare MSE loss over 100 iterations.
-- Loss-versus-iteration plot and automated tests.
+- Gradient descent using learning rates 0.01 and 0.1; compare MSE loss over 100 updates.
+- Loss-versus-iteration plot, generated CSV outputs and automated tests.
+- A separate `walkthrough/` folder demonstrates the sample inputs printed in the Week 2 task instructions.
 
 ## Data provenance
-The eight paired observations are the sample values explicitly printed in the Week 2 task screenshot. They are illustrative, self-created sample data, not collected personal records.
+The eight paired observations are the sample values explicitly printed in the Week 2 task screenshot. They are illustrative, self-created synthetic sample data, not collected personal records.
 
-## Important note about the Sheet 3 walkthrough
-The Week 2 screenshot says to reproduce the walkthrough using the supplied inputs in Sheet 3, but Sheet 3 itself was not included with the screenshots available for this project. This project uses the screenshot's explicit paired sample values for a reproducible statistics and gradient-descent demonstration. If exact reproduction of Sheet 3 is required, add its supplied code/input values and update the walkthrough section accordingly.
+## Sheet 3 walkthrough note
+The assignment says to reproduce the walkthrough using the sample data/code in Sheet 3 (Hands-On Code Walkthrough). That Sheet 3 material was not supplied in the screenshots or files available during preparation. The separate `walkthrough/` folder therefore reproduces the visible Week 2 sample inputs and required calculations; it must not be represented as an exact reproduction of unseen Sheet 3 code. If the Sheet 3 material is supplied, this folder can be aligned to it.
 
 ## Requirements
 - Python 3.9+
@@ -21,20 +22,16 @@ The Week 2 screenshot says to reproduce the walkthrough using the supplied input
 - pandas
 - matplotlib
 
-Install:
+From the repository root, run:
+
 ```bash
+cd week-02
 pip install -r requirements.txt
-```
-
-Run analysis:
-```bash
 python study_time_stats.py
-```
-
-Run tests:
-```bash
 python -m unittest discover -s tests -v
 ```
+
+The analysis script writes generated CSV files and `outputs/loss_curve.png`. The repository also includes an SVG copy of the loss plot.
 
 ## Results (population variance uses ddof=0)
 Study hours `[1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]`:
