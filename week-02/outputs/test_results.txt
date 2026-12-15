@@ -1,0 +1,4 @@
+Automated test evidence
+Command: python -m unittest discover -s tests -v
+Result: 9 tests passed, 0 failures, 0 errors.
+Coverage: mean and median; population/sample variance; dot product; correlation; outlier impact; constant vector; gradient descent learning rates; empty input; mismatched vectors.
