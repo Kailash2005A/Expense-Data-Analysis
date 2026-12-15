@@ -1,13 +1,23 @@
-# Week 2 sample-input walkthrough
+# Sheet 3 – Hands-On Code Walkthrough (Week 2)
 
-This folder provides a separate, runnable walkthrough using the paired sample values explicitly printed in the Week 2 assignment screenshots.
+This folder reproduces the code and guided-practice inputs visible in the Sheet 3 screenshots supplied for this assignment. It is separate from the independent eight-day study-time task.
 
-Run from the `week-02` directory:
+## Run
+From the `week-02` folder:
 
 ```bash
-python walkthrough/walkthrough.py
+python -m pip install -r requirements.txt
+python walkthrough/lesson.py
+python walkthrough/statistics_workshop.py
+python walkthrough/learn_one_weight.py
+python walkthrough/guided_practice.py
 ```
 
-It prints descriptive statistics, paired calculations, the outlier case, the constant-vector boundary case, and the two gradient-descent learning-rate comparisons.
+## Files
+- `lesson.py`: NumPy array mean/variance, dot product, correlation, and the five-step weight update loop.
+- `statistics_workshop.py`: supplied hours/scores arrays, population and sample variance, covariance, correlation, and outlier replacement.
+- `learn_one_weight.py`: supplied three-point linear example, MSE gradient, learning rate 0.05, and 12 updates.
+- `guided_practice.py`: visible examples 2.1–2.6 (weighted score, matrix product, conditional probability, sampling, spread, nonlinear association).
+- `observed_output.txt`: output obtained by executing the transcribed examples.
 
-**Source limitation:** The screenshots refer to a separate Sheet 3 – Hands-On Code Walkthrough, but that sheet was not supplied. This is a reproduction of the visible assignment example, not a claim that unseen Sheet 3 code has been reproduced. Replace/extend this walkthrough when Sheet 3 is available.
+The transcription covers only code and guided-practice content legible in the supplied screenshots. It does not claim to include portions of Sheet 3 that were not captured.
