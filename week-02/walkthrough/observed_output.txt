@@ -1,0 +1,55 @@
+SHEET 3 WALKTHROUGH – EXPECTED OUTPUT FROM EXECUTING THE TRANSCRIBED CODE
+
+lesson.py
+Mean: 4.0 Variance: 2.6666666666666665
+Dot: 23
+Correlation: 0.989743318610787
+0 2.4 5.76
+1 1.92 3.686
+2 1.536 2.359
+3 1.229 1.51
+4 0.983 0.966
+
+statistics_workshop.py
+Mean: 3.0
+Median: 3.0
+Population variance: 2.0
+Sample variance: 2.5
+Covariance: 23.200000000000003
+Correlation: 0.996157810530453
+Outlier mean: 7.0
+Outlier median: 3.0
+
+learn_one_weight.py
+0 0.0 18.6667
+1 0.9333 5.3096
+2 1.4311 1.5103
+3 1.6966 0.4296
+4 1.8382 0.1222
+5 1.9137 0.0348
+6 1.954 0.0099
+7 1.9755 0.0028
+8 1.9869 0.0008
+9 1.993 0.0002
+10 1.9963 0.0001
+11 1.998 0.0
+Learned weight: 1.9989
+
+guided_practice.py
+2.1 Weighted score: 10.5
+2.1 Changed third feature: 6.5
+2.2 AB: [[ 8 11]
+ [ 6 15]]
+2.2 BA: [[ 4 11]
+ [ 2 19]]
+2.3 P(mobile and failed): 0.1
+2.3 P(failed given mobile): 0.4
+2.3 After 12 more mobile successes: 0.25
+2.4 Original mean (ms): 120.0
+2.4 Mean after adding peak-hour 300 ms: 150.0
+2.5 Mean: 6.0
+2.5 Population variance: 9.0
+2.5 Sample variance: 12.0
+2.5 Population SD: 3.0
+2.5 Mean after adding 10: 16.0 variance: 9.0
+2.6 Pearson correlation: 0.0
