@@ -1,0 +1,6 @@
+Week 2 observations
+1. Study-hours mean is 2.8125 and median is 2.75.
+2. Replacing 5.0 with 25.0 raises the mean to 5.3125 and population variance to 56.2461; median remains 2.75.
+3. The constant vector [5,5,5,5,5,5,5,5] has variance 0 and standard deviation 0. Its correlation is undefined, so the program returns None safely.
+4. With standardized paired data, learning rate 0.1 reaches a lower MSE after 100 iterations (about 0.009981) than 0.01 (about 0.027393).
+5. Correlation indicates association only and does not establish causation.
