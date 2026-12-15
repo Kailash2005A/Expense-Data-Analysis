@@ -70,13 +70,17 @@ def gradient_descent(x, y, learning_rate, iterations=100):
     weight = 0.0
     bias = 0.0
     losses = []
-    for _ in range(iterations + 1):
+    # Record the initial loss, then perform exactly the requested number of updates.
+    errors = weight * xs + bias - ys
+    losses.append(float(np.mean(errors ** 2)))
+    for _ in range(iterations):
         errors = weight * xs + bias - ys
-        losses.append(float(np.mean(errors ** 2)))
         dw = 2.0 * np.mean(errors * xs)
         db = 2.0 * np.mean(errors)
         weight -= learning_rate * dw
         bias -= learning_rate * db
+        errors = weight * xs + bias - ys
+        losses.append(float(np.mean(errors ** 2)))
     return {"learning_rate": learning_rate, "iterations": iterations,
             "final_loss": losses[-1], "weight": float(weight),
             "bias": float(bias), "losses": losses}
@@ -139,6 +143,7 @@ def main():
     plt.grid(True, alpha=0.3)
     plt.tight_layout()
     plt.savefig(OUTPUT_DIR / "loss_curve.png", dpi=160)
+    plt.savefig(OUTPUT_DIR / "loss_curve.svg")
     plt.close()
 
     print("WEEK 2 - STUDY-TIME STATISTICS")
