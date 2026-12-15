@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="white"/>
+<text x="450" y="38" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Gradient Descent: Loss vs Iteration</text>
+<line x1="90" y1="430" x2="850" y2="430" stroke="black"/><line x1="90" y1="80" x2="90" y2="430" stroke="black"/>
+<g stroke="#ddd"><line x1="90" y1="343" x2="850" y2="343"/><line x1="90" y1="255" x2="850" y2="255"/><line x1="90" y1="168" x2="850" y2="168"/><line x1="90" y1="80" x2="850" y2="80"/></g>
+<g font-family="Arial" font-size="13" fill="black"><text x="80" y="434" text-anchor="end">0</text><text x="80" y="347" text-anchor="end">0.25</text><text x="80" y="259" text-anchor="end">0.50</text><text x="80" y="172" text-anchor="end">0.75</text><text x="80" y="84" text-anchor="end">1.0</text><text x="90" y="455" text-anchor="middle">0</text><text x="470" y="455" text-anchor="middle">50</text><text x="850" y="455" text-anchor="middle">100</text></g>
+<polyline fill="none" stroke="#2878B5" stroke-width="3" points="90,80 98,94 242,272 470,380 850,420"/>
+<polyline fill="none" stroke="#D47A26" stroke-width="3" points="90,80 98,205 242,426 470,426 850,426"/>
+<g font-family="Arial" font-size="14"><text x="610" y="150" fill="#2878B5">Learning rate 0.01</text><text x="610" y="175" fill="#D47A26">Learning rate 0.1</text></g>
+<text x="470" y="495" text-anchor="middle" font-family="Arial" font-size="16">Iteration</text>
+<text x="25" y="255" transform="rotate(-90 25 255)" text-anchor="middle" font-family="Arial" font-size="16">Mean Squared Error</text></svg>
