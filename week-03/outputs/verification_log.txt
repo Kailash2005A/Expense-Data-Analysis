@@ -3,29 +3,39 @@ WEEK 03 VERIFICATION LOG
 Project: Supervised Prediction Comparison
 Repository: Kailash2005A/Expense-Data-Analysis
 
-Verified repository files:
-- README.md
-- lesson.py
-- supervised_prediction_comparison.py
-- requirements.txt
-- TEST_REPORT.md
-- outputs/run_summary.json
-- outputs/wine_validation_results.csv
-- outputs/wine_heldout_predictions.csv
-- outputs/wine_classification_report.txt
-- outputs/synthetic_regression_validation_results.csv
-- outputs/synthetic_regression_heldout_predictions.csv
-- outputs/diabetes_validation_results.csv
-- outputs/lesson_output.txt
-- outputs/independent_practical_output.txt
+Execution environment:
+- Python 3.13.5
+- NumPy 2.3.5
+- pandas 2.2.3
+- scikit-learn 1.8.0
 
-Validation summary:
-- Wine classification: 133 development rows and 45 held-out rows; selected model RBF SVM; held-out accuracy 0.9778; macro-F1 0.9765.
-- Synthetic delivery regression: 15 development rows and 5 held-out rows; selected model Linear Regression; held-out MAE 1.028 minutes.
-- Diabetes benchmark: validation comparison included in diabetes_validation_results.csv.
-- Prediction shape checks, valid class checks, finite regression output, empty-input rejection, negative-input rejection, malformed-input rejection, non-finite-input rejection, zero-input acceptance and duplicate-row consistency are recorded in run_summary.json.
+Execution results:
+- lesson.py: completed successfully.
+- supervised_prediction_comparison.py: completed successfully from start to finish.
+- All generated result files were produced without an unhandled exception.
+
+Classification:
+- Wine development rows: 133; held-out rows: 45.
+- Selected model: RBF SVM.
+- Held-out accuracy: 0.9777777778.
+- Held-out macro-F1: 0.9764982374.
+
+Regression:
+- Synthetic delivery development rows: 15; held-out rows: 5.
+- Selected model: Linear Regression.
+- Held-out MAE: 1.0279712240 minutes.
+- Diabetes validation comparison generated successfully.
+
+Boundary and shape checks:
+- Classification and regression output shapes matched expected row counts.
+- Single-row predictions returned one value.
+- Empty classification batch was rejected.
+- Empty, negative, malformed and non-finite delivery inputs were rejected.
+- Zero-valued delivery input was accepted.
+- Duplicate delivery rows produced the same prediction.
 
 Reproducibility:
-Run `python -m pip install -r requirements.txt`, then `python lesson.py`, then `python supervised_prediction_comparison.py` from the week-03 directory.
+Run `python -m pip install -r requirements.txt`, then run `python lesson.py` and `python supervised_prediction_comparison.py` from the week-03 directory.
 
-Scope note: Wine and Diabetes are small teaching datasets. Delivery examples are synthetic and fictional. These results do not establish real-world deployment performance.
+Limitations:
+Wine and Diabetes are small teaching datasets. Delivery examples are synthetic and fictional. Results are for coursework comparison, not real-world deployment claims.
