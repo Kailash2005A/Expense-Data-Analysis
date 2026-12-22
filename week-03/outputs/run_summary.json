@@ -1,0 +1,33 @@
+{
+  "classification": {
+    "dataset": "scikit-learn built-in Wine dataset",
+    "features": 13,
+    "classes": ["class_0", "class_1", "class_2"],
+    "development_rows": 133,
+    "heldout_rows": 45,
+    "selected_model_by_5_fold_development_macro_f1": "rbf_svm",
+    "heldout_accuracy": 0.9777777777777777,
+    "heldout_macro_f1": 0.9764982373678026
+  },
+  "synthetic_regression": {
+    "dataset": "20 self-created fictional store-delivery examples",
+    "features": ["distance_km", "weight_kg"],
+    "target": "delivery_minutes",
+    "development_rows": 15,
+    "heldout_rows": 5,
+    "selected_model_by_5_fold_development_mae": "linear_regression",
+    "heldout_mae_minutes": 1.0279712239936614
+  },
+  "diabetes_benchmark": {
+    "dataset": "scikit-learn built-in Diabetes teaching dataset",
+    "development_rows": 331,
+    "heldout_rows": 111,
+    "validation_results_file": "diabetes_validation_results.csv"
+  },
+  "limitations": [
+    "Wine and Diabetes are small teaching datasets, not evidence of real deployment performance.",
+    "The synthetic delivery dataset has only 20 fictional rows.",
+    "A single held-out split gives one estimate; results may vary with different data or splits.",
+    "Model selection uses development-set cross-validation; held-out data is not used for selection."
+  ]
+}
