@@ -1,0 +1,44 @@
+WEEK 03 — INDEPENDENT PRACTICAL OUTPUT
+
+1. WINE CLASSIFICATION
+Validation metric: 5-fold macro-F1 on development data
+model                 mean macro-F1     standard deviation
+rbf_svm               0.99238095        0.01523810
+logistic_regression   0.98536341        0.01795130
+knn_5                 0.95788294        0.03238395
+dummy_most_frequent   0.18990570        0.00639636
+
+Selected model: RBF SVM
+Held-out rows: 45
+Held-out accuracy: 0.97777778
+Held-out macro-F1: 0.97649824
+
+2. SYNTHETIC DELIVERY-TIME REGRESSION
+Validation metric: 5-fold MAE on development data (minutes)
+model                 mean MAE          standard deviation
+linear_regression     1.05073764        0.33724648
+polynomial_degree_2   1.62807109        0.80603933
+dummy_mean            11.30249732       3.86951833
+
+Selected model: Linear Regression
+Held-out rows: 5
+Held-out MAE: 1.02797122 minutes
+
+3. DIABETES REGRESSION BENCHMARK
+Validation MAE (target units):
+linear_regression: 45.59419856
+polynomial_degree_2: 50.06620976
+dummy_mean: 66.58281675
+
+4. VALIDATION CHECKS
+- Wine held-out prediction count matches held-out target count.
+- Predicted Wine classes are members of the dataset's known classes.
+- Regression predictions have the expected shape and finite numeric values.
+- Single-row classification and regression predictions return one value.
+- Empty Wine prediction batch is rejected by the estimator.
+- Empty, negative, malformed and non-finite delivery inputs are rejected by input validation.
+- Zero distance/weight is accepted as a valid numeric boundary case.
+- Duplicate delivery rows produce identical deterministic predictions.
+
+5. LIMITATIONS
+Wine and Diabetes are small built-in teaching datasets. The delivery dataset is synthetic, fictional and contains only 20 observations. Results are instructional comparisons, not evidence of performance in a real business, medical or production environment.
