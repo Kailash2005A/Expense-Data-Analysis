@@ -1,0 +1,31 @@
+WEEK 03 VERIFICATION LOG
+
+Project: Supervised Prediction Comparison
+Repository: Kailash2005A/Expense-Data-Analysis
+
+Verified repository files:
+- README.md
+- lesson.py
+- supervised_prediction_comparison.py
+- requirements.txt
+- TEST_REPORT.md
+- outputs/run_summary.json
+- outputs/wine_validation_results.csv
+- outputs/wine_heldout_predictions.csv
+- outputs/wine_classification_report.txt
+- outputs/synthetic_regression_validation_results.csv
+- outputs/synthetic_regression_heldout_predictions.csv
+- outputs/diabetes_validation_results.csv
+- outputs/lesson_output.txt
+- outputs/independent_practical_output.txt
+
+Validation summary:
+- Wine classification: 133 development rows and 45 held-out rows; selected model RBF SVM; held-out accuracy 0.9778; macro-F1 0.9765.
+- Synthetic delivery regression: 15 development rows and 5 held-out rows; selected model Linear Regression; held-out MAE 1.028 minutes.
+- Diabetes benchmark: validation comparison included in diabetes_validation_results.csv.
+- Prediction shape checks, valid class checks, finite regression output, empty-input rejection, negative-input rejection, malformed-input rejection, non-finite-input rejection, zero-input acceptance and duplicate-row consistency are recorded in run_summary.json.
+
+Reproducibility:
+Run `python -m pip install -r requirements.txt`, then `python lesson.py`, then `python supervised_prediction_comparison.py` from the week-03 directory.
+
+Scope note: Wine and Diabetes are small teaching datasets. Delivery examples are synthetic and fictional. These results do not establish real-world deployment performance.
