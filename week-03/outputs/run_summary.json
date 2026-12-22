@@ -2,7 +2,11 @@
   "classification": {
     "dataset": "scikit-learn built-in Wine dataset",
     "features": 13,
-    "classes": ["class_0", "class_1", "class_2"],
+    "classes": [
+      "class_0",
+      "class_1",
+      "class_2"
+    ],
     "development_rows": 133,
     "heldout_rows": 45,
     "selected_model_by_5_fold_development_macro_f1": "rbf_svm",
@@ -11,7 +15,10 @@
   },
   "synthetic_regression": {
     "dataset": "20 self-created fictional store-delivery examples",
-    "features": ["distance_km", "weight_kg"],
+    "features": [
+      "distance_km",
+      "weight_kg"
+    ],
     "target": "delivery_minutes",
     "development_rows": 15,
     "heldout_rows": 5,
@@ -23,6 +30,34 @@
     "development_rows": 331,
     "heldout_rows": 111,
     "validation_results_file": "diabetes_validation_results.csv"
+  },
+  "checks": {
+    "classification_prediction_shape": [
+      45
+    ],
+    "regression_prediction_shape": [
+      5
+    ],
+    "single_classification_prediction_shape": [
+      1
+    ],
+    "single_regression_prediction_shape": [
+      1
+    ],
+    "predicted_wine_classes_valid": true,
+    "regression_predictions_finite": true,
+    "empty_classification_batch": "Correctly rejected by estimator",
+    "empty_delivery_input": "Correctly rejected",
+    "negative_delivery_input": "Correctly rejected",
+    "malformed_delivery_input": "Correctly rejected",
+    "nonfinite_delivery_input": "Correctly rejected",
+    "zero_delivery_input": {
+      "accepted": true
+    },
+    "duplicate_delivery_rows": {
+      "accepted": true,
+      "same_prediction": true
+    }
   },
   "limitations": [
     "Wine and Diabetes are small teaching datasets, not evidence of real deployment performance.",
