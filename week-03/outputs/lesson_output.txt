@@ -1,0 +1,12 @@
+Week 03 Hands-On Code Walkthrough
+
+Classification — Iris dataset
+LogisticRegression accuracy: 0.9211
+KNeighborsClassifier accuracy: 0.9211
+SVC accuracy: 0.9474
+
+Regression — Diabetes teaching dataset
+LinearRegression MAE: 41.549
+Pipeline MAE: 44.030
+
+Note: The values above are from running lesson.py with scikit-learn and random_state=42 as specified in the lesson.
