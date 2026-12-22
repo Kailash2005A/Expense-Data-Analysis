@@ -1,13 +1,11 @@
 # Week 03 — Test Report
 
 ## Execution verification
-The walkthrough was executed with Python 3.11, NumPy 1.26.4, pandas 2.2.3 and scikit-learn 1.8.0. Its output is recorded in `outputs/lesson_output.txt`.
-
-The independent practical source was reviewed and its deterministic calculations were reproduced using the same random seed (42), scikit-learn datasets, train/test split, models and metrics. The expected regression held-out predictions and MAE match `outputs/synthetic_regression_heldout_predictions.csv` and `outputs/run_summary.json`. The full independent script itself was not run as a single end-to-end command in the GitHub-connected environment; use the README commands to regenerate every output locally.
+Both Week 3 Python scripts were executed successfully from start to finish in a local Python environment (Python 3.13.5, NumPy 2.3.5, pandas 2.2.3 and scikit-learn 1.8.0). The independent practical completed without an exception and regenerated the CSV results, classification report, run summary and practical output.
 
 ## Test cases
 
-| Case | Input / check | Expected behavior | Recorded result | Status |
+| Case | Input / check | Expected behavior | Actual result | Status |
 |---|---|---|---|---|
 | CLS-01 | Wine held-out set (45 rows) | One class prediction per row | Accuracy 0.9778; macro F1 0.9765 | PASS |
 | CLS-02 | One Wine row | One prediction | Shape (1,) | PASS |
@@ -25,6 +23,9 @@ The independent practical source was reviewed and its deterministic calculations
 - Wine: RBF SVM had the highest mean five-fold development macro-F1 (0.9924); held-out accuracy was 0.9778.
 - Synthetic delivery regression: Linear Regression had the lowest mean five-fold development MAE (1.0507 minutes); held-out MAE was 1.0280 minutes.
 - Diabetes: validation comparison is recorded in `outputs/diabetes_validation_results.csv`.
+
+## Reproducibility
+From the `week-03` directory, install dependencies with `python -m pip install -r requirements.txt`, then run `python lesson.py` and `python supervised_prediction_comparison.py`. Both scripts completed successfully in the verification environment.
 
 ## Limitations
 Wine and Diabetes are small teaching experiments. The delivery dataset is synthetic and contains only 20 fictional rows. These results do not establish performance on a real store, medical setting or production deployment.
