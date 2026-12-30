@@ -1,0 +1,6 @@
+Selected tree 3 2 test accuracy 1.0 macro-F1 1.0
+         class_0  class_1  class_2
+class_0       15        0        0
+class_1        0       18        0
+class_2        0        0       12
+Depth-1 development CV error: {'actual': 'class_2', 'predicted': 'class_0', 'row': 5}
