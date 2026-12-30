@@ -1,0 +1,9 @@
+{
+  "dataset": "scikit-learn load_wine",
+  "split": {"strategy": "stratified 75/25", "random_state": 42, "development_rows": 133, "test_rows": 45},
+  "selected": {"max_depth": 3, "min_samples_leaf": 2},
+  "test": {"accuracy": 1.0, "macro_f1": 1.0, "confusion_matrix": [[15,0,0],[0,18,0],[0,0,12]], "matrix_total": 45},
+  "regression": {"actual": [3,5,2,7], "predicted": [2.5,5.5,2,6], "mae": 0.5, "mse": 0.375, "rmse": 0.6123724357, "r2": 0.8983050847},
+  "observed_development_error": "Depth-1 out-of-fold example: actual class_2 predicted class_0.",
+  "test_policy": "Held-out test set evaluated after tuning on development folds; it was not used for tuning."
+}
