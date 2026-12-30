@@ -1,0 +1,4 @@
+,precision,recall,f1-score,support
+class_0,1.0,1.0,1.0,15
+class_1,1.0,1.0,1.0,18
+class_2,1.0,1.0,1.0,12
