@@ -1,9 +1,99 @@
 {
   "dataset": "scikit-learn load_wine",
-  "split": {"strategy": "stratified 75/25", "random_state": 42, "development_rows": 133, "test_rows": 45},
-  "selected": {"max_depth": 3, "min_samples_leaf": 2},
-  "test": {"accuracy": 1.0, "macro_f1": 1.0, "confusion_matrix": [[15,0,0],[0,18,0],[0,0,12]], "matrix_total": 45},
-  "regression": {"actual": [3,5,2,7], "predicted": [2.5,5.5,2,6], "mae": 0.5, "mse": 0.375, "rmse": 0.6123724357, "r2": 0.8983050847},
-  "observed_development_error": "Depth-1 out-of-fold example: actual class_2 predicted class_0.",
-  "test_policy": "Held-out test set evaluated after tuning on development folds; it was not used for tuning."
+  "split": {
+    "strategy": "stratified 75/25",
+    "seed": 42,
+    "development_rows": 133,
+    "test_rows": 45
+  },
+  "depth_comparison": [
+    {
+      "max_depth": 1,
+      "train_macro_f1_mean": 0.5259232015789551,
+      "development_macro_f1_mean": 0.5019059691216554,
+      "development_macro_f1_std": 0.0397855195095898,
+      "gap": 0.024017232457299698
+    },
+    {
+      "max_depth": 3,
+      "train_macro_f1_mean": 0.9982767191383596,
+      "development_macro_f1_mean": 0.9129805044120565,
+      "development_macro_f1_std": 0.053060686181456235,
+      "gap": 0.08529621472630311
+    },
+    {
+      "max_depth": 5,
+      "train_macro_f1_mean": 1,
+      "development_macro_f1_mean": 0.9051551924690975,
+      "development_macro_f1_std": 0.053687040266055024,
+      "gap": 0.09484480753090252
+    }
+  ],
+  "selected": {
+    "max_depth": 3,
+    "min_samples_leaf": 2
+  },
+  "test": {
+    "accuracy": 1,
+    "macro_f1": 1,
+    "confusion_matrix": [
+      [
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ],
+    "matrix_total": 45
+  },
+  "manual_class_0": {
+    "precision": 1,
+    "recall": 1,
+    "sklearn_precision": 1,
+    "sklearn_recall": 1
+  },
+  "depth1_development_oof_error": {
+    "actual": "class_2",
+    "predicted": "class_0",
+    "row": 5
+  },
+  "regression": {
+    "actual": [
+      3,
+      5,
+      2,
+      7
+    ],
+    "predicted": [
+      2.5,
+      5.5,
+      2,
+      6
+    ],
+    "mae": 0.5,
+    "mse": 0.375,
+    "rmse": 0.6123724356957945,
+    "r2": 0.8983050847457628
+  },
+  "test_policy": "Held-out test data is used once after tuning on development folds; it is not a tuning dataset.",
+  "checks": {
+    "prediction_shape": [
+      45
+    ],
+    "valid_classes": true,
+    "confusion_total_matches_test": true,
+    "single_row_prediction": true,
+    "empty_batch": "ValueError as expected",
+    "manual_precision_recall_match": true,
+    "numeric_mae_expected_0_5": true
+  }
 }
