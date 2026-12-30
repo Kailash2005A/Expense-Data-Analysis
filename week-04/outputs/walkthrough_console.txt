@@ -1,0 +1,5 @@
+Iris walkthrough accuracy: 0.8947368421052632 macro-F1: 0.8968253968253969
+            setosa  versicolor  virginica
+setosa          12           0          0
+versicolor       0          12          1
+virginica        0           3         10
