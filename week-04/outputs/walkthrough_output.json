@@ -1,5 +1,8 @@
 {
-  "dataset": "scikit-learn load_iris", "train_rows": 112, "test_rows": 38,
-  "accuracy": 0.8947368421, "macro_f1": 0.8968253968,
-  "confusion_matrix": [[12,0,0],[0,12,1],[0,3,10]]
+  "dataset": "scikit-learn load_iris",
+  "train_rows": 112,
+  "test_rows": 38,
+  "accuracy": 0.8947368421052632,
+  "macro_f1": 0.8968253968253969,
+  "confusion_matrix": [[12, 0, 0], [0, 12, 1], [0, 3, 10]]
 }
